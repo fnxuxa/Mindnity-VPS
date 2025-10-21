@@ -1,0 +1,9 @@
+{
+  "name": "n8n-server",
+  "scripts": {
+    "start": "n8n start"
+  },
+  "dependencies": {
+    "n8n": "^1.0.0"
+  }
+}
